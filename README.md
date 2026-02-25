@@ -99,4 +99,4 @@ ImageGenerator/
 
 ## License
 
-This project is provided for educational purposes. Please review the terms of service of the third-party APIs before using them in production.
+This project is licensed under the [MIT License](LICENSE). Please review the terms of service of the third-party APIs before using them in production.
