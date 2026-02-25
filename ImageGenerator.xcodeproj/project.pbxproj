@@ -1,0 +1,945 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 70;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		810605CF2CA7202400AA14FC /* ImagesContainer.xcdatamodeld in Sources */ = {isa = PBXBuildFile; fileRef = 810605CD2CA7202400AA14FC /* ImagesContainer.xcdatamodeld */; };
+		8113530E2D0728DD00EF7288 /* GoogleMobileAds in Frameworks */ = {isa = PBXBuildFile; productRef = 81AFB3AD2CCAA8F000733F6A /* GoogleMobileAds */; };
+		81A6D9502CA1D94E008DF260 /* SwiftUIImageViewer in Frameworks */ = {isa = PBXBuildFile; productRef = 81A6D94F2CA1D94E008DF260 /* SwiftUIImageViewer */; };
+		81AFB3BB2CCAA8F000733F6A /* ImagesContainer.xcdatamodeld in Sources */ = {isa = PBXBuildFile; fileRef = 810605CD2CA7202400AA14FC /* ImagesContainer.xcdatamodeld */; };
+		81AFB3C82CCAA8F000733F6A /* ImageGeneratorApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 81B2D31F2C959187009D78F9 /* ImageGeneratorApp.swift */; };
+		81AFB3D22CCAA8F000733F6A /* SwiftUIImageViewer in Frameworks */ = {isa = PBXBuildFile; productRef = 81AFB3A72CCAA8F000733F6A /* SwiftUIImageViewer */; };
+		81AFB3D32CCAA8F000733F6A /* OpenAIKit in Frameworks */ = {isa = PBXBuildFile; productRef = 81AFB3A52CCAA8F000733F6A /* OpenAIKit */; };
+		81AFB3D52CCAA8F000733F6A /* YouTubePlayerKit in Frameworks */ = {isa = PBXBuildFile; productRef = 81AFB3AB2CCAA8F000733F6A /* YouTubePlayerKit */; };
+		81AFB3D62CCAA8F000733F6A /* NSFWDetector in Frameworks */ = {isa = PBXBuildFile; productRef = 81AFB3A92CCAA8F000733F6A /* NSFWDetector */; };
+		81AFB3D82CCAA8F000733F6A /* Launch Screen.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = 81B2D3332C959A9C009D78F9 /* Launch Screen.storyboard */; };
+		81AFB3D92CCAA8F000733F6A /* Preview Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 81B2D3262C959189009D78F9 /* Preview Assets.xcassets */; };
+		81AFB3DA2CCAA8F000733F6A /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 81B2D3232C959189009D78F9 /* Assets.xcassets */; };
+		81B2D3202C959187009D78F9 /* ImageGeneratorApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 81B2D31F2C959187009D78F9 /* ImageGeneratorApp.swift */; };
+		81B2D3242C959189009D78F9 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 81B2D3232C959189009D78F9 /* Assets.xcassets */; };
+		81B2D3272C959189009D78F9 /* Preview Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 81B2D3262C959189009D78F9 /* Preview Assets.xcassets */; };
+		81B2D3342C959A9C009D78F9 /* Launch Screen.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = 81B2D3332C959A9C009D78F9 /* Launch Screen.storyboard */; };
+		81B96D3B2CD76BAE00FD346A /* RevenueCat in Frameworks */ = {isa = PBXBuildFile; productRef = 81B96D3A2CD76BAE00FD346A /* RevenueCat */; };
+		81B96D3D2CD76BAE00FD346A /* RevenueCatUI in Frameworks */ = {isa = PBXBuildFile; productRef = 81B96D3C2CD76BAE00FD346A /* RevenueCatUI */; };
+		81B96D402CD76BDF00FD346A /* RevenueCat in Frameworks */ = {isa = PBXBuildFile; productRef = 81B96D3F2CD76BDF00FD346A /* RevenueCat */; };
+		81B96D422CD76BE300FD346A /* RevenueCatUI in Frameworks */ = {isa = PBXBuildFile; productRef = 81B96D412CD76BE300FD346A /* RevenueCatUI */; };
+		81B96D442CD76C4700FD346A /* StoreKit.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 81B96D432CD76C4700FD346A /* StoreKit.framework */; };
+		EA1D14792DAAD2D000A1CDA6 /* GoogleService-Info.plist in Resources */ = {isa = PBXBuildFile; fileRef = EA1D14782DAAD2D000A1CDA6 /* GoogleService-Info.plist */; };
+		EA1D147A2DAAD2D000A1CDA6 /* GoogleService-Info.plist in Resources */ = {isa = PBXBuildFile; fileRef = EA1D14782DAAD2D000A1CDA6 /* GoogleService-Info.plist */; };
+		EA1D147D2DAAD33200A1CDA6 /* FirebaseCore in Frameworks */ = {isa = PBXBuildFile; productRef = EA1D147C2DAAD33200A1CDA6 /* FirebaseCore */; };
+		EA1D147F2DAAD33200A1CDA6 /* FirebaseMessaging in Frameworks */ = {isa = PBXBuildFile; productRef = EA1D147E2DAAD33200A1CDA6 /* FirebaseMessaging */; };
+		EA1D14812DAAD33200A1CDA6 /* FirebaseRemoteConfig in Frameworks */ = {isa = PBXBuildFile; productRef = EA1D14802DAAD33200A1CDA6 /* FirebaseRemoteConfig */; };
+		EA1F56812D981232002F0B13 /* Kingfisher in Frameworks */ = {isa = PBXBuildFile; productRef = EA1F56802D981232002F0B13 /* Kingfisher */; };
+		EA9D9EDB2DAC1C6D0084CE35 /* GoogleMobileAds in Frameworks */ = {isa = PBXBuildFile; productRef = EA9D9EDA2DAC1C6D0084CE35 /* GoogleMobileAds */; };
+		EAEA15B12D91E07900B31C4A /* Lottie in Frameworks */ = {isa = PBXBuildFile; productRef = EAEA15B02D91E07900B31C4A /* Lottie */; };
+		EAEA16832D91E42C00B31C4A /* LottieLoading.json in Resources */ = {isa = PBXBuildFile; fileRef = EAEA16822D91E42C00B31C4A /* LottieLoading.json */; };
+		EAEA16842D91E42C00B31C4A /* LottieLoading.json in Resources */ = {isa = PBXBuildFile; fileRef = EAEA16822D91E42C00B31C4A /* LottieLoading.json */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		810605CE2CA7202400AA14FC /* ImagesContainer.xcdatamodel */ = {isa = PBXFileReference; lastKnownFileType = wrapper.xcdatamodel; path = ImagesContainer.xcdatamodel; sourceTree = "<group>"; };
+		816EEC952CA4817F001271E7 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = Info.plist; sourceTree = "<group>"; };
+		81AFB3DF2CCAA8F000733F6A /* ImageGeneratorDev.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = ImageGeneratorDev.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		81AFB3E02CCAA8F000733F6A /* ImageGeneratorDevInfo.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; name = ImageGeneratorDevInfo.plist; path = /Users/macbookm1/Documents/GitHub/ImageGenerator/ImageGeneratorDevInfo.plist; sourceTree = "<absolute>"; };
+		81B2D31C2C959187009D78F9 /* ImageGenerator.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = ImageGenerator.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		81B2D31F2C959187009D78F9 /* ImageGeneratorApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ImageGeneratorApp.swift; sourceTree = "<group>"; };
+		81B2D3232C959189009D78F9 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		81B2D3262C959189009D78F9 /* Preview Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = "Preview Assets.xcassets"; sourceTree = "<group>"; };
+		81B2D3282C959189009D78F9 /* ImageGenerator.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = ImageGenerator.entitlements; sourceTree = "<group>"; };
+		81B2D3332C959A9C009D78F9 /* Launch Screen.storyboard */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; path = "Launch Screen.storyboard"; sourceTree = "<group>"; };
+		81B96D432CD76C4700FD346A /* StoreKit.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = StoreKit.framework; path = System/Library/Frameworks/StoreKit.framework; sourceTree = SDKROOT; };
+		EA1D14782DAAD2D000A1CDA6 /* GoogleService-Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = "GoogleService-Info.plist"; sourceTree = "<group>"; };
+		EAEA16822D91E42C00B31C4A /* LottieLoading.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = LottieLoading.json; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFileSystemSynchronizedRootGroup section */
+		EAE35A782D8F189A00DABFD3 /* Core */ = {isa = PBXFileSystemSynchronizedRootGroup; explicitFileTypes = {}; explicitFolders = (); path = Core; sourceTree = "<group>"; };
+		EAE35A792D8F18A200DABFD3 /* Code */ = {isa = PBXFileSystemSynchronizedRootGroup; explicitFileTypes = {}; explicitFolders = (); path = Code; sourceTree = "<group>"; };
+		EAE6814D2D8761B200F4F59A /* Videos */ = {isa = PBXFileSystemSynchronizedRootGroup; explicitFileTypes = {}; explicitFolders = (); path = Videos; sourceTree = "<group>"; };
+/* End PBXFileSystemSynchronizedRootGroup section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		81AFB3D12CCAA8F000733F6A /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				8113530E2D0728DD00EF7288 /* GoogleMobileAds in Frameworks */,
+				81AFB3D22CCAA8F000733F6A /* SwiftUIImageViewer in Frameworks */,
+				81AFB3D32CCAA8F000733F6A /* OpenAIKit in Frameworks */,
+				81B96D422CD76BE300FD346A /* RevenueCatUI in Frameworks */,
+				81B96D402CD76BDF00FD346A /* RevenueCat in Frameworks */,
+				81AFB3D52CCAA8F000733F6A /* YouTubePlayerKit in Frameworks */,
+				81AFB3D62CCAA8F000733F6A /* NSFWDetector in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		81B2D3192C959187009D78F9 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				EA1D14812DAAD33200A1CDA6 /* FirebaseRemoteConfig in Frameworks */,
+				EA1D147F2DAAD33200A1CDA6 /* FirebaseMessaging in Frameworks */,
+				EA9D9EDB2DAC1C6D0084CE35 /* GoogleMobileAds in Frameworks */,
+				EA1F56812D981232002F0B13 /* Kingfisher in Frameworks */,
+				EAEA15B12D91E07900B31C4A /* Lottie in Frameworks */,
+				81A6D9502CA1D94E008DF260 /* SwiftUIImageViewer in Frameworks */,
+				81B96D3D2CD76BAE00FD346A /* RevenueCatUI in Frameworks */,
+				EA1D147D2DAAD33200A1CDA6 /* FirebaseCore in Frameworks */,
+				81B96D442CD76C4700FD346A /* StoreKit.framework in Frameworks */,
+				81B96D3B2CD76BAE00FD346A /* RevenueCat in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		81B2D3132C959187009D78F9 = {
+			isa = PBXGroup;
+			children = (
+				81B2D31E2C959187009D78F9 /* ImageGenerator */,
+				81AFB3E02CCAA8F000733F6A /* ImageGeneratorDevInfo.plist */,
+				81B96D3E2CD76BDF00FD346A /* Frameworks */,
+				81B2D31D2C959187009D78F9 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		81B2D31D2C959187009D78F9 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				81B2D31C2C959187009D78F9 /* ImageGenerator.app */,
+				81AFB3DF2CCAA8F000733F6A /* ImageGeneratorDev.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		81B2D31E2C959187009D78F9 /* ImageGenerator */ = {
+			isa = PBXGroup;
+			children = (
+				EA1D14782DAAD2D000A1CDA6 /* GoogleService-Info.plist */,
+				EAEA16822D91E42C00B31C4A /* LottieLoading.json */,
+				EAE35A792D8F18A200DABFD3 /* Code */,
+				EAE35A782D8F189A00DABFD3 /* Core */,
+				EAE6814D2D8761B200F4F59A /* Videos */,
+				816EEC952CA4817F001271E7 /* Info.plist */,
+				81B2D31F2C959187009D78F9 /* ImageGeneratorApp.swift */,
+				81B2D3232C959189009D78F9 /* Assets.xcassets */,
+				81B2D3282C959189009D78F9 /* ImageGenerator.entitlements */,
+				81B2D3252C959189009D78F9 /* Preview Content */,
+				81B2D3332C959A9C009D78F9 /* Launch Screen.storyboard */,
+				810605CD2CA7202400AA14FC /* ImagesContainer.xcdatamodeld */,
+			);
+			path = ImageGenerator;
+			sourceTree = "<group>";
+		};
+		81B2D3252C959189009D78F9 /* Preview Content */ = {
+			isa = PBXGroup;
+			children = (
+				81B2D3262C959189009D78F9 /* Preview Assets.xcassets */,
+			);
+			path = "Preview Content";
+			sourceTree = "<group>";
+		};
+		81B96D3E2CD76BDF00FD346A /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+				81B96D432CD76C4700FD346A /* StoreKit.framework */,
+			);
+			name = Frameworks;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		81AFB3A42CCAA8F000733F6A /* ImageGeneratorDev */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 81AFB3DB2CCAA8F000733F6A /* Build configuration list for PBXNativeTarget "ImageGeneratorDev" */;
+			buildPhases = (
+				81AFB3AF2CCAA8F000733F6A /* Sources */,
+				81AFB3D12CCAA8F000733F6A /* Frameworks */,
+				81AFB3D72CCAA8F000733F6A /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			fileSystemSynchronizedGroups = (
+				EAE35A782D8F189A00DABFD3 /* Core */,
+				EAE35A792D8F18A200DABFD3 /* Code */,
+				EAE6814D2D8761B200F4F59A /* Videos */,
+			);
+			name = ImageGeneratorDev;
+			packageProductDependencies = (
+				81AFB3A52CCAA8F000733F6A /* OpenAIKit */,
+				81AFB3A72CCAA8F000733F6A /* SwiftUIImageViewer */,
+				81AFB3A92CCAA8F000733F6A /* NSFWDetector */,
+				81AFB3AB2CCAA8F000733F6A /* YouTubePlayerKit */,
+				81AFB3AD2CCAA8F000733F6A /* GoogleMobileAds */,
+				81B96D3F2CD76BDF00FD346A /* RevenueCat */,
+				81B96D412CD76BE300FD346A /* RevenueCatUI */,
+			);
+			productName = ImageGenerator;
+			productReference = 81AFB3DF2CCAA8F000733F6A /* ImageGeneratorDev.app */;
+			productType = "com.apple.product-type.application";
+		};
+		81B2D31B2C959187009D78F9 /* ImageGenerator */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 81B2D32B2C959189009D78F9 /* Build configuration list for PBXNativeTarget "ImageGenerator" */;
+			buildPhases = (
+				81B2D3182C959187009D78F9 /* Sources */,
+				81B2D3192C959187009D78F9 /* Frameworks */,
+				81B2D31A2C959187009D78F9 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			fileSystemSynchronizedGroups = (
+				EAE35A782D8F189A00DABFD3 /* Core */,
+				EAE35A792D8F18A200DABFD3 /* Code */,
+				EAE6814D2D8761B200F4F59A /* Videos */,
+			);
+			name = ImageGenerator;
+			packageProductDependencies = (
+				81A6D94F2CA1D94E008DF260 /* SwiftUIImageViewer */,
+				81B96D3A2CD76BAE00FD346A /* RevenueCat */,
+				81B96D3C2CD76BAE00FD346A /* RevenueCatUI */,
+				EAEA15B02D91E07900B31C4A /* Lottie */,
+				EA1F56802D981232002F0B13 /* Kingfisher */,
+				EA1D147C2DAAD33200A1CDA6 /* FirebaseCore */,
+				EA1D147E2DAAD33200A1CDA6 /* FirebaseMessaging */,
+				EA1D14802DAAD33200A1CDA6 /* FirebaseRemoteConfig */,
+				EA9D9EDA2DAC1C6D0084CE35 /* GoogleMobileAds */,
+			);
+			productName = ImageGenerator;
+			productReference = 81B2D31C2C959187009D78F9 /* ImageGenerator.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		81B2D3142C959187009D78F9 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1540;
+				LastUpgradeCheck = 1620;
+				TargetAttributes = {
+					81B2D31B2C959187009D78F9 = {
+						CreatedOnToolsVersion = 15.4;
+					};
+				};
+			};
+			buildConfigurationList = 81B2D3172C959187009D78F9 /* Build configuration list for PBXProject "ImageGenerator" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = 81B2D3132C959187009D78F9;
+			packageReferences = (
+				81A6D94E2CA1D94E008DF260 /* XCRemoteSwiftPackageReference "swiftui-image-viewer" */,
+				81B96D392CD76BAE00FD346A /* XCRemoteSwiftPackageReference "purchases-ios-spm" */,
+				EAEA15AF2D91E07900B31C4A /* XCRemoteSwiftPackageReference "lottie-ios" */,
+				EA1F567F2D981232002F0B13 /* XCRemoteSwiftPackageReference "Kingfisher" */,
+				EA1D147B2DAAD33200A1CDA6 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */,
+				EA9D9ED92DAC1C6D0084CE35 /* XCRemoteSwiftPackageReference "swift-package-manager-google-mobile-ads" */,
+			);
+			productRefGroup = 81B2D31D2C959187009D78F9 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				81B2D31B2C959187009D78F9 /* ImageGenerator */,
+				81AFB3A42CCAA8F000733F6A /* ImageGeneratorDev */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		81AFB3D72CCAA8F000733F6A /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				81AFB3D82CCAA8F000733F6A /* Launch Screen.storyboard in Resources */,
+				EAEA16842D91E42C00B31C4A /* LottieLoading.json in Resources */,
+				81AFB3D92CCAA8F000733F6A /* Preview Assets.xcassets in Resources */,
+				81AFB3DA2CCAA8F000733F6A /* Assets.xcassets in Resources */,
+				EA1D147A2DAAD2D000A1CDA6 /* GoogleService-Info.plist in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		81B2D31A2C959187009D78F9 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				81B2D3342C959A9C009D78F9 /* Launch Screen.storyboard in Resources */,
+				EAEA16832D91E42C00B31C4A /* LottieLoading.json in Resources */,
+				81B2D3272C959189009D78F9 /* Preview Assets.xcassets in Resources */,
+				81B2D3242C959189009D78F9 /* Assets.xcassets in Resources */,
+				EA1D14792DAAD2D000A1CDA6 /* GoogleService-Info.plist in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		81AFB3AF2CCAA8F000733F6A /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				81AFB3BB2CCAA8F000733F6A /* ImagesContainer.xcdatamodeld in Sources */,
+				81AFB3C82CCAA8F000733F6A /* ImageGeneratorApp.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		81B2D3182C959187009D78F9 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				810605CF2CA7202400AA14FC /* ImagesContainer.xcdatamodeld in Sources */,
+				81B2D3202C959187009D78F9 /* ImageGeneratorApp.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		81AFB3652CCAA7F800733F6A /* Dev */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEAD_CODE_STRIPPING = YES;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MACOSX_DEPLOYMENT_TARGET = 14.5;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = macosx;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Dev;
+		};
+		81AFB3662CCAA7F800733F6A /* Dev */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = ImageGenerator/ImageGenerator.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				COMBINE_HIDPI_IMAGES = YES;
+				CURRENT_PROJECT_VERSION = 2;
+				DEAD_CODE_STRIPPING = YES;
+				DEVELOPMENT_ASSET_PATHS = "\"ImageGenerator/Preview Content\"";
+				DEVELOPMENT_TEAM = J6WDBVB643;
+				ENABLE_HARDENED_RUNTIME = YES;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = ImageGenerator/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = AICreation;
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.graphics-design";
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				INFOPLIST_KEY_NSPhotoLibraryAddUsageDescription = "We need to access Photo Libary to save your created photo.";
+				INFOPLIST_KEY_UILaunchStoryboardName = "Launch Screen";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = UIInterfaceOrientationPortrait;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown";
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				MARKETING_VERSION = 1.2.7;
+				PRODUCT_BUNDLE_IDENTIFIER = com.sametcagriaktepe.ImageGenerator;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Dev;
+		};
+		81AFB3DC2CCAA8F000733F6A /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = ImageGenerator/ImageGenerator.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				COMBINE_HIDPI_IMAGES = YES;
+				CURRENT_PROJECT_VERSION = 1;
+				DEAD_CODE_STRIPPING = YES;
+				DEVELOPMENT_ASSET_PATHS = "\"ImageGenerator/Preview Content\"";
+				DEVELOPMENT_TEAM = J6WDBVB643;
+				ENABLE_HARDENED_RUNTIME = YES;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = ImageGeneratorDevInfo.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = AICreation;
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				INFOPLIST_KEY_UILaunchStoryboardName = "Launch Screen.storyboard";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = UIInterfaceOrientationPortrait;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				MARKETING_VERSION = 1.2.1;
+				PRODUCT_BUNDLE_IDENTIFIER = com.sametcagriaktepe.ImageGenerator;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		81AFB3DD2CCAA8F000733F6A /* Dev */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = ImageGenerator/ImageGenerator.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				COMBINE_HIDPI_IMAGES = YES;
+				CURRENT_PROJECT_VERSION = 1;
+				DEAD_CODE_STRIPPING = YES;
+				DEVELOPMENT_ASSET_PATHS = "\"ImageGenerator/Preview Content\"";
+				DEVELOPMENT_TEAM = J6WDBVB643;
+				ENABLE_HARDENED_RUNTIME = YES;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = ImageGeneratorDevInfo.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = AICreation;
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				INFOPLIST_KEY_UILaunchStoryboardName = "Launch Screen.storyboard";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = UIInterfaceOrientationPortrait;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				MARKETING_VERSION = 1.2.1;
+				PRODUCT_BUNDLE_IDENTIFIER = com.sametcagriaktepe.ImageGenerator;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEV;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Dev;
+		};
+		81AFB3DE2CCAA8F000733F6A /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = ImageGenerator/ImageGenerator.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				COMBINE_HIDPI_IMAGES = YES;
+				CURRENT_PROJECT_VERSION = 1;
+				DEAD_CODE_STRIPPING = YES;
+				DEVELOPMENT_ASSET_PATHS = "\"ImageGenerator/Preview Content\"";
+				DEVELOPMENT_TEAM = J6WDBVB643;
+				ENABLE_HARDENED_RUNTIME = YES;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = ImageGeneratorDevInfo.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = AICreation;
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				INFOPLIST_KEY_UILaunchStoryboardName = "Launch Screen.storyboard";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = UIInterfaceOrientationPortrait;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				MARKETING_VERSION = 1.2.1;
+				PRODUCT_BUNDLE_IDENTIFIER = com.sametcagriaktepe.ImageGenerator;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		81B2D3292C959189009D78F9 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEAD_CODE_STRIPPING = YES;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MACOSX_DEPLOYMENT_TARGET = 14.5;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = macosx;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		81B2D32A2C959189009D78F9 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEAD_CODE_STRIPPING = YES;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MACOSX_DEPLOYMENT_TARGET = 14.5;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SDKROOT = macosx;
+				SWIFT_COMPILATION_MODE = wholemodule;
+			};
+			name = Release;
+		};
+		81B2D32C2C959189009D78F9 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = ImageGenerator/ImageGenerator.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				COMBINE_HIDPI_IMAGES = YES;
+				CURRENT_PROJECT_VERSION = 2;
+				DEAD_CODE_STRIPPING = YES;
+				DEVELOPMENT_ASSET_PATHS = "\"ImageGenerator/Preview Content\"";
+				DEVELOPMENT_TEAM = J6WDBVB643;
+				ENABLE_HARDENED_RUNTIME = YES;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = ImageGenerator/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = AICreation;
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.graphics-design";
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				INFOPLIST_KEY_NSPhotoLibraryAddUsageDescription = "We need to access Photo Libary to save your created photo.";
+				INFOPLIST_KEY_UILaunchStoryboardName = "Launch Screen";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = UIInterfaceOrientationPortrait;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown";
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				MARKETING_VERSION = 1.2.7;
+				PRODUCT_BUNDLE_IDENTIFIER = com.sametcagriaktepe.ImageGenerator;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		81B2D32D2C959189009D78F9 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = ImageGenerator/ImageGenerator.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				COMBINE_HIDPI_IMAGES = YES;
+				CURRENT_PROJECT_VERSION = 2;
+				DEAD_CODE_STRIPPING = YES;
+				DEVELOPMENT_ASSET_PATHS = "\"ImageGenerator/Preview Content\"";
+				DEVELOPMENT_TEAM = J6WDBVB643;
+				ENABLE_HARDENED_RUNTIME = YES;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = ImageGenerator/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = AICreation;
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.graphics-design";
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				INFOPLIST_KEY_NSPhotoLibraryAddUsageDescription = "We need to access Photo Libary to save your created photo.";
+				INFOPLIST_KEY_UILaunchStoryboardName = "Launch Screen";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = UIInterfaceOrientationPortrait;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown";
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				MARKETING_VERSION = 1.2.7;
+				PRODUCT_BUNDLE_IDENTIFIER = com.sametcagriaktepe.ImageGenerator;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		81AFB3DB2CCAA8F000733F6A /* Build configuration list for PBXNativeTarget "ImageGeneratorDev" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				81AFB3DC2CCAA8F000733F6A /* Debug */,
+				81AFB3DD2CCAA8F000733F6A /* Dev */,
+				81AFB3DE2CCAA8F000733F6A /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		81B2D3172C959187009D78F9 /* Build configuration list for PBXProject "ImageGenerator" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				81B2D3292C959189009D78F9 /* Debug */,
+				81AFB3652CCAA7F800733F6A /* Dev */,
+				81B2D32A2C959189009D78F9 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		81B2D32B2C959189009D78F9 /* Build configuration list for PBXNativeTarget "ImageGenerator" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				81B2D32C2C959189009D78F9 /* Debug */,
+				81AFB3662CCAA7F800733F6A /* Dev */,
+				81B2D32D2C959189009D78F9 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+
+/* Begin XCRemoteSwiftPackageReference section */
+		81A6D94E2CA1D94E008DF260 /* XCRemoteSwiftPackageReference "swiftui-image-viewer" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/fuzzzlove/swiftui-image-viewer.git";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 1.0.0;
+			};
+		};
+		81AFB3A62CCAA8F000733F6A /* XCRemoteSwiftPackageReference "OpenAIKit" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/OpenDive/OpenAIKit.git";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 2.0.1;
+			};
+		};
+		81AFB3A82CCAA8F000733F6A /* XCRemoteSwiftPackageReference "swiftui-image-viewer" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/fuzzzlove/swiftui-image-viewer.git";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 1.0.0;
+			};
+		};
+		81AFB3AA2CCAA8F000733F6A /* XCRemoteSwiftPackageReference "NSFWDetector" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/lovoo/NSFWDetector.git";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 1.2.0;
+			};
+		};
+		81AFB3AC2CCAA8F000733F6A /* XCRemoteSwiftPackageReference "YouTubePlayerKit" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/SvenTiigi/YouTubePlayerKit.git";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 1.9.0;
+			};
+		};
+		81AFB3AE2CCAA8F000733F6A /* XCRemoteSwiftPackageReference "swift-package-manager-google-mobile-ads" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/googleads/swift-package-manager-google-mobile-ads.git";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 11.10.0;
+			};
+		};
+		81B96D392CD76BAE00FD346A /* XCRemoteSwiftPackageReference "purchases-ios-spm" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/RevenueCat/purchases-ios-spm.git";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 5.7.1;
+			};
+		};
+		EA1D147B2DAAD33200A1CDA6 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/firebase/firebase-ios-sdk";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 11.11.0;
+			};
+		};
+		EA1F567F2D981232002F0B13 /* XCRemoteSwiftPackageReference "Kingfisher" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/onevcat/Kingfisher.git";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 8.3.1;
+			};
+		};
+		EA9D9ED92DAC1C6D0084CE35 /* XCRemoteSwiftPackageReference "swift-package-manager-google-mobile-ads" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/googleads/swift-package-manager-google-mobile-ads.git";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 12.2.0;
+			};
+		};
+		EAEA15AF2D91E07900B31C4A /* XCRemoteSwiftPackageReference "lottie-ios" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/airbnb/lottie-ios.git";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 4.5.1;
+			};
+		};
+/* End XCRemoteSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		81A6D94F2CA1D94E008DF260 /* SwiftUIImageViewer */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 81A6D94E2CA1D94E008DF260 /* XCRemoteSwiftPackageReference "swiftui-image-viewer" */;
+			productName = SwiftUIImageViewer;
+		};
+		81AFB3A52CCAA8F000733F6A /* OpenAIKit */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 81AFB3A62CCAA8F000733F6A /* XCRemoteSwiftPackageReference "OpenAIKit" */;
+			productName = OpenAIKit;
+		};
+		81AFB3A72CCAA8F000733F6A /* SwiftUIImageViewer */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 81AFB3A82CCAA8F000733F6A /* XCRemoteSwiftPackageReference "swiftui-image-viewer" */;
+			productName = SwiftUIImageViewer;
+		};
+		81AFB3A92CCAA8F000733F6A /* NSFWDetector */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 81AFB3AA2CCAA8F000733F6A /* XCRemoteSwiftPackageReference "NSFWDetector" */;
+			productName = NSFWDetector;
+		};
+		81AFB3AB2CCAA8F000733F6A /* YouTubePlayerKit */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 81AFB3AC2CCAA8F000733F6A /* XCRemoteSwiftPackageReference "YouTubePlayerKit" */;
+			productName = YouTubePlayerKit;
+		};
+		81AFB3AD2CCAA8F000733F6A /* GoogleMobileAds */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 81AFB3AE2CCAA8F000733F6A /* XCRemoteSwiftPackageReference "swift-package-manager-google-mobile-ads" */;
+			productName = GoogleMobileAds;
+		};
+		81B96D3A2CD76BAE00FD346A /* RevenueCat */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 81B96D392CD76BAE00FD346A /* XCRemoteSwiftPackageReference "purchases-ios-spm" */;
+			productName = RevenueCat;
+		};
+		81B96D3C2CD76BAE00FD346A /* RevenueCatUI */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 81B96D392CD76BAE00FD346A /* XCRemoteSwiftPackageReference "purchases-ios-spm" */;
+			productName = RevenueCatUI;
+		};
+		81B96D3F2CD76BDF00FD346A /* RevenueCat */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 81B96D392CD76BAE00FD346A /* XCRemoteSwiftPackageReference "purchases-ios-spm" */;
+			productName = RevenueCat;
+		};
+		81B96D412CD76BE300FD346A /* RevenueCatUI */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 81B96D392CD76BAE00FD346A /* XCRemoteSwiftPackageReference "purchases-ios-spm" */;
+			productName = RevenueCatUI;
+		};
+		EA1D147C2DAAD33200A1CDA6 /* FirebaseCore */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = EA1D147B2DAAD33200A1CDA6 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
+			productName = FirebaseCore;
+		};
+		EA1D147E2DAAD33200A1CDA6 /* FirebaseMessaging */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = EA1D147B2DAAD33200A1CDA6 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
+			productName = FirebaseMessaging;
+		};
+		EA1D14802DAAD33200A1CDA6 /* FirebaseRemoteConfig */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = EA1D147B2DAAD33200A1CDA6 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
+			productName = FirebaseRemoteConfig;
+		};
+		EA1F56802D981232002F0B13 /* Kingfisher */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = EA1F567F2D981232002F0B13 /* XCRemoteSwiftPackageReference "Kingfisher" */;
+			productName = Kingfisher;
+		};
+		EA9D9EDA2DAC1C6D0084CE35 /* GoogleMobileAds */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = EA9D9ED92DAC1C6D0084CE35 /* XCRemoteSwiftPackageReference "swift-package-manager-google-mobile-ads" */;
+			productName = GoogleMobileAds;
+		};
+		EAEA15B02D91E07900B31C4A /* Lottie */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = EAEA15AF2D91E07900B31C4A /* XCRemoteSwiftPackageReference "lottie-ios" */;
+			productName = Lottie;
+		};
+/* End XCSwiftPackageProductDependency section */
+
+/* Begin XCVersionGroup section */
+		810605CD2CA7202400AA14FC /* ImagesContainer.xcdatamodeld */ = {
+			isa = XCVersionGroup;
+			children = (
+				810605CE2CA7202400AA14FC /* ImagesContainer.xcdatamodel */,
+			);
+			currentVersion = 810605CE2CA7202400AA14FC /* ImagesContainer.xcdatamodel */;
+			path = ImagesContainer.xcdatamodeld;
+			sourceTree = "<group>";
+			versionGroupType = wrapper.xcdatamodel;
+		};
+/* End XCVersionGroup section */
+	};
+	rootObject = 81B2D3142C959187009D78F9 /* Project object */;
+}
